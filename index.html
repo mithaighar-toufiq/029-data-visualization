@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#029 Data Visualization</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#ff6b4a"/><path d="M10 50 L24 34 L34 40 L50 18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="18" r="5" fill="#ffb020"/></svg>
+<div><span class="tag">#029 · Intermediate</span><h1>Data Visualization</h1><div>Paste CSV, get bar, line and pie charts with real statistics.</div></div></header>
+<main>
+<section class="panel"><h2>Your data (CSV)</h2>
+<p><small>Format: <code>label,value</code> per line. A header row is auto-detected. Extra columns are ignored. Your data stays in this browser.</small></p>
+<textarea id="csv" aria-label="CSV data"></textarea>
+<div class="row"><button id="drawBtn">Visualize</button>
+<select id="sample" aria-label="Sample dataset"><option value="">Load sample…</option>
+<option value="sales">Monthly sales (sample)</option><option value="marks">Subject marks (sample)</option>
+<option value="expenses">Monthly expenses ₹ (sample)</option></select>
+<button id="clearBtn" class="alt">Clear</button></div>
+<p id="msg" role="alert"></p>
+<label><input type="checkbox" id="sortChk"> Sort by value (high to low)</label>
+<div id="tableWrap"></div></section>
+<section class="panel"><div class="row" role="tablist">
+<button id="tabBar" class="on">Bar</button><button id="tabLine" class="alt">Line</button><button id="tabPie" class="alt">Pie</button></div>
+<canvas id="chart" width="820" height="340" aria-label="Data chart"></canvas>
+<div class="legend" id="legend"></div><p id="chartAlt"></p>
+<div class="stats">
+<div>Count<b id="sCount">—</b></div><div>Sum<b id="sSum">—</b></div><div>Mean<b id="sMean">—</b></div>
+<div>Median<b id="sMedian">—</b></div><div>Min / Max<b id="sMinMax">—</b></div><div>Std deviation<b id="sStd">—</b></div></div>
+</section></main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
